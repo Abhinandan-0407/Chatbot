@@ -1,0 +1,12 @@
+streamlit
+openai
+langchain-pinecone
+langchain
+tiktoken
+python-dotenv
+pymongo
+scikit-learn
+numpy
+langchain-community
+langchain_openai
+pypdf
